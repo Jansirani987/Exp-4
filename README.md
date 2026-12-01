@@ -43,3 +43,6 @@ Design database tables for Patients, Doctors, Appointments, Bills, and Reports
 <img width="982" height="655" alt="image" src="https://github.com/user-attachments/assets/78972a40-410e-4c6c-900a-0eee24b00b69" />
 
 # RESULT:
+
+Thus the Hospital management system project was executed and the output was verified.
+
